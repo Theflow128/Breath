@@ -1,3 +1,7 @@
+<div align="center">
+
+<img src="docs/logo.png" alt="Breath app logo" width="192" height="192" />
+
 # Breath — Interval Breathing Timer
 
 ![Android](https://img.shields.io/badge/Android-7.0%2B%20(API%2024)-3DDC84?logo=android&logoColor=white)
@@ -5,6 +9,8 @@
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)
 ![Room](https://img.shields.io/badge/Room-2.7.0-00897B)
 ![License](https://img.shields.io/badge/License-MIT-blue)
+
+</div>
 
 <details>
 <summary><b>🇬🇧 English — Expand to read</b></summary>
