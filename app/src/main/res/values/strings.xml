@@ -1,0 +1,152 @@
+<resources>
+    <string name="app_name">Breath</string>
+    <string name="app_subtitle">Interval Timer</string>
+
+    <!-- Navigation & Tabs -->
+    <string name="nav_home">Home</string>
+    <string name="nav_presets">Presets</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Actions & Common Buttons -->
+    <string name="action_start_session">Start Practice</string>
+    <string name="action_start">Start</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Finish</string>
+    <string name="action_skip_phase">Skip Phase</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_done">Done</string>
+    <string name="action_presets">Presets</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_save_as_preset">Save as Preset</string>
+    <string name="action_save_preset">Save Preset</string>
+    <string name="action_test">Test</string>
+    <string name="action_close">Close</string>
+
+    <!-- Breathing Phases -->
+    <string name="phase_inhale">Inhale</string>
+    <string name="phase_hold_inhale">Hold</string>
+    <string name="phase_exhale">Exhale</string>
+    <string name="phase_hold_exhale">Hold</string>
+    <string name="phase_idle">Ready</string>
+    <string name="phase_finished">Finished</string>
+
+    <!-- Breathing Phase Descriptions -->
+    <string name="phase_desc_inhale">Inhale smoothly through your nose</string>
+    <string name="phase_desc_hold_inhale">Hold your breath</string>
+    <string name="phase_desc_exhale">Exhale smoothly through your mouth</string>
+    <string name="phase_desc_hold_exhale">Hold your breath on exhale</string>
+    <string name="phase_desc_idle">Select a preset or customize phases</string>
+    <string name="phase_desc_finished">Session finished successfully</string>
+
+    <!-- Phase Labels with timing -->
+    <string name="phase_label_inhale">Inhale: %1$ds</string>
+    <string name="phase_label_hold">Hold: %1$ds</string>
+    <string name="phase_label_exhale">Exhale: %1$ds</string>
+
+    <!-- Unit Labels -->
+    <string name="unit_sec_short">s</string>
+    <string name="unit_min_short">min</string>
+    <string name="unit_min_chip">m</string>
+    <string name="notif_session_completed">Session completed (%1$s)</string>
+    <string name="notif_session_status">%1$s: %2$d %3$s | Cycle %4$d | %5$s</string>
+    <string name="notif_channel_name">Breathing Timer</string>
+    <string name="notif_channel_desc">Interval breathing activity notifications</string>
+
+    <!-- Phase Stepper Labels -->
+    <string name="stepper_inhale">Inhale</string>
+    <string name="stepper_hold_inhale">Hold (inhale)</string>
+    <string name="stepper_exhale">Exhale</string>
+    <string name="stepper_hold_exhale">Hold (exhale)</string>
+    <string name="stepper_unit_sec">%1$d s</string>
+
+    <!-- Home Screen -->
+    <string name="home_active_preset">Active Preset</string>
+    <string name="home_choose_preset">Select</string>
+    <string name="home_session_duration">Session Duration</string>
+    <string name="home_duration_infinite">No limit</string>
+    <string name="home_duration_minutes">%1$d minutes practice</string>
+    <string name="home_duration_hint">Tap "Presets" to adjust breathing phases</string>
+    <string name="home_tap_to_change_phases">Tap to change phases</string>
+
+    <!-- Session Screen -->
+    <string name="session_paused">PAUSED</string>
+    <string name="session_in_progress">SESSION IN PROGRESS</string>
+    <string name="session_cycle_count">Cycle: %1$d</string>
+    <string name="session_elapsed_time">Elapsed: %1$s</string>
+    <string name="session_remaining_time">Remaining: %1$s</string>
+    <string name="session_sound_on">Sound on</string>
+    <string name="session_sound_off">Sound off</string>
+    <string name="session_vibration_on">Vibration on</string>
+    <string name="session_vibration_off">Vibration off</string>
+
+    <!-- Presets Window & Dialogs -->
+    <string name="presets_title">Presets &amp; Customizer</string>
+    <string name="presets_custom_constructor">Breathing Customizer</string>
+    <string name="presets_saved_list">Saved Presets</string>
+    <string name="presets_default_badge">Active</string>
+    <string name="presets_save_dialog_title">Save Preset</string>
+    <string name="presets_save_dialog_prompt">Enter a name for your custom breathing pattern:</string>
+    <string name="presets_save_dialog_hint">e.g. 4-7-8 Sleep or Square 5s</string>
+    <string name="presets_edit_dialog_title">Edit Preset</string>
+    <string name="presets_name_label">Preset Name</string>
+    <string name="presets_cycle_duration">Single cycle duration: %1$d s</string>
+
+    <!-- Settings Dialog -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language_section">App Language</string>
+    <string name="settings_language">Language</string>
+    <string name="language_en">English</string>
+    <string name="language_ru">Русский</string>
+    <string name="settings_sound_section">Audio Cues</string>
+    <string name="settings_enable_sound">Sound Feedback</string>
+    <string name="settings_volume">Sound Volume</string>
+    <string name="settings_sound_inhale">Inhale Cue</string>
+    <string name="settings_sound_hold_inhale">Inhale Hold Cue</string>
+    <string name="settings_sound_exhale">Exhale Cue</string>
+    <string name="settings_sound_hold_exhale">Exhale Hold Cue</string>
+    <string name="settings_sound_finish">Completion Cue</string>
+    <string name="settings_vibration_section">Haptic Feedback</string>
+    <string name="settings_enable_vibration">Vibrate on Phase Change</string>
+    <string name="settings_vibration_intensity">Vibration Intensity</string>
+    <string name="settings_vibration_duration">Pulse Duration</string>
+
+    <!-- Sound Types -->
+    <string name="sound_click">Click (Metronome)</string>
+    <string name="sound_click_desc">Short wooden knock</string>
+    <string name="sound_bell">Bell</string>
+    <string name="sound_bell_desc">Clear chime crystal</string>
+    <string name="sound_drop">Water Drop</string>
+    <string name="sound_drop_desc">Soft splash drop</string>
+    <string name="sound_marimba">Marimba</string>
+    <string name="sound_marimba_desc">Warm melodic chord</string>
+    <string name="sound_zen_gong">Zen Gong</string>
+    <string name="sound_zen_gong_desc">Deep meditative gong</string>
+    <string name="sound_digital_pip">Digital Beep</string>
+    <string name="sound_digital_pip_desc">Minimalist pulse</string>
+    <string name="sound_silent">Mute</string>
+    <string name="sound_silent_desc">No audio cue</string>
+
+    <!-- Default Preset Titles -->
+    <string name="preset_square">Box Breathing</string>
+    <string name="preset_relax">Relaxation</string>
+    <string name="preset_calm">Calming</string>
+    <string name="preset_coherent">Coherent</string>
+    <string name="preset_energize">Energizing</string>
+    <string name="preset_custom">Custom Preset</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_app_icon">App Icon</string>
+    <string name="cd_presets_icon">Presets Icon</string>
+    <string name="cd_settings_icon">Settings Icon</string>
+    <string name="cd_increase_time">Increase time</string>
+    <string name="cd_decrease_time">Decrease time</string>
+    <string name="cd_move_up">Move up</string>
+    <string name="cd_move_down">Move down</string>
+    <string name="cd_delete_preset">Delete preset</string>
+    <string name="cd_edit_preset">Edit preset</string>
+</resources>

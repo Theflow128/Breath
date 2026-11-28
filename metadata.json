@@ -1,0 +1,8 @@
+{
+  "name": "Breath",
+  "description": "Minimalist interval breathing exercise app with customizable phases, presets, haptic feedback, background execution, and audio mixing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
